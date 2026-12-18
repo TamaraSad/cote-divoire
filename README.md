@@ -6,6 +6,7 @@
 - `application/index.html`: приложение (Android, iPhone)
 - `inscription/index.html`: регистрация и проверка аккаунта
 - `depot/index.html`: пополнение через Mobile Money
+- `retrait/index.html`: вывод выигрыша
 - `assets/`: картинки страниц и превью для соцсетей (`og-*.jpg`)
 - `404.html`, `robots.txt`, `sitemap.xml`, `favicon.*`
 
