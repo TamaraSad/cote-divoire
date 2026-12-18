@@ -5,6 +5,7 @@
 - `index.html`: главная
 - `application/index.html`: приложение (Android, iPhone)
 - `inscription/index.html`: регистрация и проверка аккаунта
+- `depot/index.html`: пополнение через Mobile Money
 - `assets/`: картинки страниц и превью для соцсетей (`og-*.jpg`)
 - `404.html`, `robots.txt`, `sitemap.xml`, `favicon.*`
 
